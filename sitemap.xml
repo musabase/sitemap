@@ -1,23 +1,24 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.musabase.com/2026/12/how-to-install-cachyos.html</loc><lastmod>2026-12-10T11:55:35Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/12/install-caelestia-on-cachyos.html</loc><lastmod>2026-12-22T12:58:31Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/12/how-to-install-cachyos.html</loc><lastmod>2026-12-22T13:08:25Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/11/hyde-hyprland-dotfiles-on-nixos.html</loc><lastmod>2026-12-19T15:35:30Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/10/install-end4-pc-dotfiles-on-hyprland.html</loc><lastmod>2026-12-19T15:36:26Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/10/install-end-4-hyprland-dotfiles-on-nixos.html</loc><lastmod>2026-12-19T15:36:46Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/10/install-end-4-kde-dots-on-arch-linux.html</loc><lastmod>2026-10-23T09:46:31Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/09/install-caelestia-kde-dots-on-arch-linux.html</loc><lastmod>2026-11-28T08:18:00Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/09/install-caelestia-dotfiles-on-nixos.html</loc><lastmod>2026-11-05T17:14:53Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/10/install-end-4-kde-dots-on-arch-linux.html</loc><lastmod>2026-12-22T13:13:47Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/09/install-caelestia-kde-dots-on-arch-linux.html</loc><lastmod>2026-12-22T13:10:14Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/09/install-caelestia-dotfiles-on-nixos.html</loc><lastmod>2026-12-22T13:09:58Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/09/install-ml4w-hyprland-dotfiles-on-nixos.html</loc><lastmod>2026-11-05T17:15:21Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/09/install-jakoolit-hyprland-dotfiles-on-nixos.html</loc><lastmod>2026-11-05T17:15:31Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/08/protonup-qt-and-ge-proton-on-arch-linux.html</loc><lastmod>2026-10-23T09:47:58Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/08/jakoolit-hyprland-flatpak-setup-flathub.html</loc><lastmod>2026-10-23T09:48:07Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/06/how-to-manually-install-caelestia-dotfiles-on-hyprland.html</loc><lastmod>2026-11-28T08:18:54Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/06/install-omarchy-os-manually-separate-partition.html</loc><lastmod>2026-10-25T13:42:11Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/06/how-to-manually-install-caelestia-dotfiles-on-hyprland.html</loc><lastmod>2026-12-22T13:09:41Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/06/install-omarchy-os-manually-separate-partition.html</loc><lastmod>2026-12-22T13:12:40Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/06/how-to-set-up-snapper-grub-btrfs-arch-linux.html</loc><lastmod>2026-10-23T09:48:48Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/06/how-to-install-arch-linux-with-btrfs-filesystem.html</loc><lastmod>2026-10-23T09:48:57Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/05/how-to-install-omarchy-os.html</loc><lastmod>2026-10-23T09:49:06Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/05/how-to-install-omarchy-os.html</loc><lastmod>2026-12-22T13:12:23Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/04/msi-afterburner-alternative-on-linux.html</loc><lastmod>2026-11-18T11:14:03Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2026/04/gaming-on-linux-vs-windows.html</loc><lastmod>2026-11-13T09:03:56Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2026/04/gaming-on-linux-vs-windows.html</loc><lastmod>2026-12-22T13:12:57Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/03/windows-games-on-arch-linux-with-wine.html</loc><lastmod>2026-10-23T09:50:09Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/02/run-non-steam-games-on-arch-linux-bottles.html</loc><lastmod>2026-10-23T09:50:48Z</lastmod></url>
   <url><loc>https://www.musabase.com/2026/01/run-windows-games-on-linux-using-steam-proton.html</loc><lastmod>2026-10-23T09:51:07Z</lastmod></url>
@@ -32,12 +33,12 @@
   <url><loc>https://www.musabase.com/2026/01/fix-slow-pacman-downloads-arch-linux.html</loc><lastmod>2026-10-23T09:52:29Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/12/install-kde-plasma-on-arch-linux.html</loc><lastmod>2026-12-19T15:25:58Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/12/how-to-install-fedora-silverblue.html</loc><lastmod>2026-10-23T09:52:51Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/11/how-to-install-nixos.html</loc><lastmod>2026-11-05T17:19:28Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/11/how-to-install-nixos.html</loc><lastmod>2026-12-22T13:13:14Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/11/how-to-install-xfce-on-openbsd.html</loc><lastmod>2026-10-23T09:53:09Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/11/how-to-install-xfce-on-freebsd.html</loc><lastmod>2026-10-23T09:53:18Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/10/how-to-install-end-4-hyprland-dotfiles-on-arch-linux.html</loc><lastmod>2026-12-19T15:38:01Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/10/how-to-install-jakoolit-hyprland-dotfiles.html</loc><lastmod>2026-12-19T15:38:21Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/10/install-caelestia-dotfiles-on-arch-linux.html</loc><lastmod>2026-12-19T15:37:06Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/10/how-to-install-end-4-hyprland-dotfiles-on-arch-linux.html</loc><lastmod>2026-12-22T13:12:07Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/10/how-to-install-jakoolit-hyprland-dotfiles.html</loc><lastmod>2026-12-22T13:10:48Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/10/install-caelestia-dotfiles-on-arch-linux.html</loc><lastmod>2026-12-22T13:08:44Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/08/how-to-install-a-desktop-environment-on-gentoo.html</loc><lastmod>2026-10-23T09:54:03Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/08/install-and-configure-desktop-sessions-on-openbsd.html</loc><lastmod>2026-10-23T09:54:14Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/08/install-gnome-on-freebsd-a-dual-desktop-environment-setup-guide.html</loc><lastmod>2026-10-23T09:54:25Z</lastmod></url>
@@ -48,22 +49,22 @@
   <url><loc>https://www.musabase.com/2025/07/how-to-install-gentoo-most-complex-os.html</loc><lastmod>2026-10-23T09:55:26Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/06/install-debian-the-hard-way.html</loc><lastmod>2026-10-23T09:55:38Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/06/how-to-automate-minimal-arch-linux.html</loc><lastmod>2026-10-23T09:55:50Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/06/arch-linux-with-hyprland-hyde-project.html</loc><lastmod>2026-12-04T12:10:04Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/05/how-to-install-hyprland-ml4w-on-arch-linux.html</loc><lastmod>2026-12-19T15:39:05Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/06/arch-linux-with-hyprland-hyde-project.html</loc><lastmod>2026-12-22T13:10:31Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/05/how-to-install-hyprland-ml4w-on-arch-linux.html</loc><lastmod>2026-12-22T13:11:50Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/05/single-gpu-passthrough-on-vm.html</loc><lastmod>2026-12-19T15:38:44Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/04/how-to-install-linux-distribution-on.html</loc><lastmod>2026-12-19T15:39:27Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/04/how-to-bypass-annoying-microsoft-sign.html</loc><lastmod>2026-10-23T09:56:51Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/04/how-to-virtualize-steamos-test-its.html</loc><lastmod>2026-10-23T09:57:04Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/03/how-to-install-near-native-vms-on-linux.html</loc><lastmod>2026-10-23T09:57:17Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/03/chrome-os-flex-no-nonsense-qemu.html</loc><lastmod>2026-10-23T09:57:30Z</lastmod></url>
-  <url><loc>https://www.musabase.com/2025/03/the-complete-arch-linux-installation.html</loc><lastmod>2026-10-23T09:57:44Z</lastmod></url>
+  <url><loc>https://www.musabase.com/2025/03/the-complete-arch-linux-installation.html</loc><lastmod>2026-12-22T13:13:31Z</lastmod></url>
   <url><loc>https://www.musabase.com/2025/03/the-ultimate-guide-to-dual-boot-arch.html</loc><lastmod>2026-12-19T15:39:46Z</lastmod></url>
-  <url><loc>https://www.musabase.com/p/advanced-linux-distributions.html</loc><lastmod>2026-09-29T21:07:03Z</lastmod></url>
+  <url><loc>https://www.musabase.com/p/advanced-linux-distributions.html</loc><lastmod>2026-12-22T13:07:10Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/complete-bsd-roadmap-installation.html</loc><lastmod>2026-09-29T21:04:18Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/linux-gaming-roadmap-complete-musabase.html</loc><lastmod>2026-09-29T20:22:19Z</lastmod></url>
-  <url><loc>https://www.musabase.com/p/complete-arch-linux-roadmap.html</loc><lastmod>2026-10-08T11:46:06Z</lastmod></url>
+  <url><loc>https://www.musabase.com/p/complete-arch-linux-roadmap.html</loc><lastmod>2026-12-22T13:07:31Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/linux-virtualization-qemukvm-complete.html</loc><lastmod>2026-09-29T20:15:52Z</lastmod></url>
-  <url><loc>https://www.musabase.com/p/best-hyprland-dotfiles-for-linux.html</loc><lastmod>2026-11-05T17:18:50Z</lastmod></url>
+  <url><loc>https://www.musabase.com/p/best-hyprland-dotfiles-for-linux.html</loc><lastmod>2026-12-22T13:05:54Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/term-of-service.html</loc><lastmod>2026-01-18T19:39:27Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/code-snippets.html</loc><lastmod>2025-12-28T18:47:41Z</lastmod></url>
   <url><loc>https://www.musabase.com/p/contact-us.html</loc><lastmod>2025-12-17T08:05:43Z</lastmod></url>
